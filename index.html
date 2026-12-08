@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TinyWishes</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;600;800&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <header class="top">
+        <h1>TinyWishes!</h1>
+        <p>Never miss a friend's birthday again.</p>
+    </header>
+
+    <main class="layout">
+        <section class="panel">
+            <h2>Add a birthday</h2>
+            <form id="bdayForm">
+                <label for="name">Name</label>
+                <input id="name" type="text" placeholder="e.g. Mano" required />
+
+                <label for="group">Friends group</label>
+                <textarea id="group" rows="2" placeholder="School, Neighbourhood"></textarea>
+
+                <label for="date">Birthday</label>
+                <input id="date" type="date" required />
+
+                <button type="submit">Save birthday</button>
+            </form>
+        </section>
+
+        <section class="panel">
+            <h2>Upcoming birthdays</h2>
+            <ul id="bdayList"></ul>
+            <p id="empty" class="empty">No birthdays yet. Add your first one on the left.</p>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
